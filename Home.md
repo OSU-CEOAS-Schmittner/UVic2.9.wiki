@@ -5,20 +5,20 @@ Info for MOBI is available at http://people.oregonstate.edu/~schmita2/Models/MOB
 
 Follow these steps to use git:
 1) clone the code
-git clone https://github.com/OSU-CEOAS-Schmittner/UVic2.9
+> git clone https://github.com/OSU-CEOAS-Schmittner/UVic2.9
 
 2) modify the code
 2.1) edit the code in updates/latest
 2.2) copy the tested and modifed code to a new updates directory (e.g. if the previous latest was 06 use 07)
 
 3) add the new directory
-git add 07
+> git add 07
 
 4) commit your changes
-git commit
+> git commit
 
 5) push your changes to github
-git push origin master
+> git push origin master
 
 You're all done! Congratulations! And thank you for contributing!
 
