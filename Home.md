@@ -1,3 +1,4 @@
 Welcome to the UVic2.9 wiki!
-![f1]
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
+This version of the UVic climate model is used and developed by various groups around the world.
+Basic info for UVic is available at http://climate.uvic.ca/model/
+Info for MOBI is available at http://people.oregonstate.edu/~schmita2/Models/MOBI/index.html
