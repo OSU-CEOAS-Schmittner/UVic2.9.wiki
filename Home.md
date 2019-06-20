@@ -4,17 +4,17 @@ Basic info for UVic is available at http://climate.uvic.ca/model/
 Info for MOBI is available at http://people.oregonstate.edu/~schmita2/Models/MOBI/index.html
 
 Follow these steps to use git:
-1) clone the code
+1. clone the code
 > git clone https://github.com/OSU-CEOAS-Schmittner/UVic2.9
 
-2) modify the code
-2.1) edit the code in updates/latest
-2.2) copy the tested and modifed code to a new updates directory (e.g. if the previous latest was 06 use 07)
+2. modify the code
+* edit the code in updates/latest
+* copy the tested and modifed code to a new updates directory (e.g. if the previous latest was 06 use 07)
 
-3) add the new directory
+3. add the new directory
 > git add 07
 
-4) commit your changes
+4. commit your changes
 > git commit
 
 5) push your changes to github
@@ -22,3 +22,5 @@ Follow these steps to use git:
 
 You're all done! Congratulations! And thank you for contributing!
 
+
+***
