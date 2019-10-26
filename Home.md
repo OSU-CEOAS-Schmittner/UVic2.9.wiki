@@ -3,8 +3,11 @@ This version of the UVic climate model is used and developed by various groups a
 Basic info for UVic is available at http://climate.uvic.ca/model/
 Info for MOBI is available at http://people.oregonstate.edu/~schmita2/Models/MOBI/index.html
 
-Follow these steps to use git:
-1. clone the code
+Follow these steps to use git to download, use, modify and contribute:
+1. create a fork 
+
+
+clone the code
 > git clone https://github.com/OSU-CEOAS-Schmittner/UVic2.9
 
 2. modify the code
