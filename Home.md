@@ -29,7 +29,13 @@ Follow these steps to use git to download, use, modify and contribute. Steps 1-3
 5. Modify the code and commit your changes
 * edit the code in updates/latest
 * `git commit -am "add super parameterization"`
-> Here “add super parameterization” is a comment describing your changes. You can (and typically should) make many commits. Once you’ve tested your code and think it is good to be merged to the main repository continue with the next step.
+> Here “add super parameterization” is a comment describing your changes. You can (and typically should) make many commits. To add a new file (e.g. updates/latest/source/sed/sed.F) do
+* `git add updates/latest/source/sed/sed.F`
+and commit again
+* `git commit`
+This will open the vim editor where you can add comments. Save and quite vim with "ZZ".
+
+Once you’ve tested your code and think it is good to be merged to the main repository continue with the next step. 
 
 6. Push your changes to github
 * `git push origin new-UVic-feature`
