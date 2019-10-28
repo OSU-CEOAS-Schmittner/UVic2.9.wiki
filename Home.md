@@ -25,17 +25,19 @@ Follow these steps to use git to download, use, modify and contribute:
 * `git checkout -b new-UVic-feature`
 > This command does two things. It creates the branch "new-UVic-feature" and it switches to it. You can achieve the same with two separate commands: `git branch new-UVic-feature` and `git checkout new-UVic-feature`
 
-3. modify the code
+5. Modify the code
 * edit the code in updates/latest
 
-3. add the new directory
-> git add 07
+6. Commit your changes
+* `git commit -am "add super parameterization"`
+> Here “add super parameterization” is a comment describing your changes. You can (and typically should) make many commits. Once you’ve tested your code and think it is good to be merged to the main repository continue with the next step.
 
-4. commit your changes
-> git commit
+7. Push your changes to github
+* `git push origin new-UVic-feature`
+> On github a new branch will show up in your fork with a green button saying, “Compare and pull request”. 
 
-5) push your changes to github
-> git push origin master
+8. Initiate pull request by clicking on that button
+> This will show up on the main repository site and notify me through email. I can then merge it into the main repository.
 
 You're all done! Congratulations! And thank you for contributing!
 
