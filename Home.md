@@ -10,8 +10,8 @@ Follow these steps to use git to download, use, modify and contribute:
 (my fork url is https://github.com/andreasschmittner/UVic2.9)
 
 2. Clone your fork onto your server. On the command line type:
-*`git clone https://github.com/your_github_username/UVic2.9`
-*`cd UVic2.9`
+* `git clone https://github.com/your_github_username/UVic2.9`
+* `cd UVic2.9`
 The following command shows the remote repository, which by default was given the name "origin"
 > git remote -v
 
