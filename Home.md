@@ -22,8 +22,8 @@ Follow these steps to use git to download, use, modify and contribute:
 * 'git pull upstream master'
 
 4. Create a new branch
-> git checkout -b new-UVic-feature
-This command does two things. It creates the branch "new-UVic-feature" and it switches to it. You can achieve the same with two separate commands: 1. git branch new-UVic-feature, 2. git checkout new-UVic-feature
+* `git checkout -b new-UVic-feature`
+> This command does two things. It creates the branch "new-UVic-feature" and it switches to it. You can achieve the same with two separate commands: `git branch new-UVic-feature` and `git checkout new-UVic-feature`
 
 3. modify the code
 * edit the code in updates/latest
