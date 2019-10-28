@@ -24,7 +24,7 @@ Follow these steps to use git to download, use, modify and contribute. Steps 1-3
 
 4. Create a new branch
 * `git checkout -b new-UVic-feature`
-> This command does two things. It creates the branch "new-UVic-feature" and it switches to it. You can achieve the same with two separate commands: `git branch new-UVic-feature` and `git checkout new-UVic-feature`
+> This command does two things. It creates the branch "new-UVic-feature" and it switches to it. You can achieve the same with two separate commands: `git branch new-UVic-feature` and `git checkout new-UVic-feature`. You can use different branches. To see which branches there are use `git branch`. The main branch is called "master".
 
 5. Modify the code and commit your changes
 * edit the code in updates/latest
