@@ -3,7 +3,8 @@ This version of the UVic climate model is used and developed by various groups a
 Basic info for UVic is available at http://climate.uvic.ca/model/
 Info for MOBI is available at http://people.oregonstate.edu/~schmita2/Models/MOBI/index.html
 
-Follow these steps to use git to download, use, modify and contribute:
+Follow these steps to use git to download, use, modify and contribute. Steps 1-3 are only necessary the first time. This workflow is also described https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow.
+
 1. Create a fork on github 
 * in a browser goto the main repository https://github.com/OSU-CEOAS-Schmittner/UVic2.9 
 * click on the fork button in the upper right. Your fork URL will be something like https://github.com/your_github_username/UVic2.9 (my fork url is https://github.com/andreasschmittner/UVic2.9).
@@ -39,5 +40,6 @@ Follow these steps to use git to download, use, modify and contribute:
 
 You're all done! Congratulations! And thank you for contributing!
 
+More details about this work flow are described here: https://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project.
 
 ***
