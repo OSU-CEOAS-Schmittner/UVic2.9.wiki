@@ -6,8 +6,7 @@ Info for MOBI is available at http://people.oregonstate.edu/~schmita2/Models/MOB
 Follow these steps to use git to download, use, modify and contribute:
 1. Create a fork on github 
 * in a browser goto the main repository https://github.com/OSU-CEOAS-Schmittner/UVic2.9 
-* click on the fork button in the upper right. Your fork URL will be something like "https://github.com/your_github_username/UVic2.9"
-(my fork url is https://github.com/andreasschmittner/UVic2.9)
+* click on the fork button in the upper right. Your fork URL will be something like https://github.com/your_github_username/UVic2.9 (my fork url is https://github.com/andreasschmittner/UVic2.9).
 
 2. Clone your fork onto your local machine. On the command line type:
 * `git clone https://github.com/your_github_username/UVic2.9`
