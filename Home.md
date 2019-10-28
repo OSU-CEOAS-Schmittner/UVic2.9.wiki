@@ -20,7 +20,7 @@ Follow these steps to use git to download, use, modify and contribute. Steps 1-3
 > In git the main repository will now be known as “upstream”, in contrast to your fork on the server (“origin”). 
 * `git remote -v`
 > Now shows you both remote repositories. If the main repository had been changed after you’ve forked from it, you could pull in those changes:
-* 'git pull upstream master'
+* `git pull upstream master`
 
 4. Create a new branch
 * `git checkout -b new-UVic-feature`
