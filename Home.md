@@ -40,6 +40,11 @@ Follow these steps to use git to download, use, modify and contribute. Steps 1-3
 
 You're all done! Congratulations! And thank you for contributing!
 
-More details about this work flow are described here: https://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project.
+More details about this work flow are described here: https://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project. In particular you want to make sure your local repository is up-to-date with the main repository as described at the end of the previous URL. You can do this by changing to your local master branch:
+* `git checkout master`
+and then pulling in the master branch of the main repository:
+* `git pull upstream master`
+and push your local to your github fork: 
+* `git push origin master`
 
 ***
