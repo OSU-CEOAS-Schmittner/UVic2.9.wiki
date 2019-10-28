@@ -33,7 +33,7 @@ Follow these steps to use git to download, use, modify and contribute. Steps 1-3
 * `git add updates/latest/source/sed/sed.F`
 and commit again
 * `git commit`
-This will open the vim editor where you can add comments. Save and quite vim with "ZZ".
+This will open the vim editor where you can add comments. Save and quit vim with "ZZ".
 
 Once you’ve tested your code and think it is good to be merged to the main repository continue with the next step. 
 
