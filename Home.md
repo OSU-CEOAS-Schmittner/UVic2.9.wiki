@@ -47,5 +47,5 @@ and then pulling in the master branch of the main repository:
 and push your local to your github fork: 
 * `git push origin master`
 
-To learn more about git and github have a look at this book https://git-scm.com/book especially the chapters on [git basics](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository), branching and distributed git.
+To learn more about git and github have a look at this book https://git-scm.com/book especially the chapters on [basics](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository) and [branching](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell).
 ***
