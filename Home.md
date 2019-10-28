@@ -42,7 +42,7 @@ Once you’ve tested your code and think it is good to be merged to the main rep
 > On github a new branch will show up in your fork with a green button saying, “Compare and pull request”. 
 
 7. Initiate pull request by clicking on that button
-> This will show up on the main repository site and notify me through email. I can then merge it into the main repository.
+> This will show up on the main repository site and notify me through email. I can then merge it into the main repository. If you're done with working on the new branch and it has been merged you can delete it with `git branch -d new-UVic-feature`. 
 
 You're all done! Congratulations! And thank you for contributing!
 
