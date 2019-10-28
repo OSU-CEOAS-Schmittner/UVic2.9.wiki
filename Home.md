@@ -53,5 +53,7 @@ and then pulling in the master branch of the main repository:
 and push your local to your github fork: 
 * `git push origin master`
 
+Other useful git commands are `git log` and `git status`. Please only use /updates/latest to edit code. This will be our development branch. Once in a while it will be copied to a new numbered updates directory, e.g. 07.
+
 To learn more about git and github have a look at this book https://git-scm.com/book especially the chapters on [basics](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository) and [branching](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell).
 ***
