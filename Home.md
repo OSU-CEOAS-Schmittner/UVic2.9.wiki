@@ -2,7 +2,7 @@ Welcome to the UVic2.9 wiki!
 This version of the [UVic climate model](http://climate.uvic.ca/model/) is used and developed by various groups around the world.
 More info about MOBI is available at the [MOBI wiki](https://github.com/andreasschmittner/UVic2.9/wiki/Model-of-Ocean-Biogeochemistry-and-Isotopes-(MOBI)).
 
-Follow these steps to use git to download, use, modify and contribute. Steps 1-3 are only necessary the first time. This workflow is also described https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow.
+Follow these steps to use git to download, use, modify and contribute. Steps 1-3 are only necessary the first time. This workflow is also described [elsewhere](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow).
 
 1. Create a fork on github 
 * in a browser goto the main repository https://github.com/OSU-CEOAS-Schmittner/UVic2.9 
